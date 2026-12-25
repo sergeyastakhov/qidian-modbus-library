@@ -1,0 +1,1 @@
+{"seq": 1, "utc_start": "2026-12-25T20:22:38.849+00:00", "label": "gap_0007_fc03", "fc": 3, "register": "0x0007", "count": 1, "request": "01 03 00 07 00 01 35 CB", "response": "01 03 02 00 00 B8 44", "elapsed_ms": 40.937, "transport_status": "ok", "status": "ok", "crc_ok": true, "address_ok": true, "response_fc": 3, "words_u16": [0], "words_hex": ["0x0000"], "words_i16": [0]}

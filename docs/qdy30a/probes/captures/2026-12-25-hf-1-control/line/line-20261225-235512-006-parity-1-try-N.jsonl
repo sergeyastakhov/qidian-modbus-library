@@ -1,0 +1,1 @@
+{"seq": 1, "utc_start": "2026-12-25T20:55:14.650+00:00", "label": "parity-1-try-N", "fc": 3, "register": "0x0025", "count": 1, "request": "01 03 00 25 00 01 95 C1", "response": null, "elapsed_ms": 510.626, "transport_status": "timeout", "status": "timeout"}

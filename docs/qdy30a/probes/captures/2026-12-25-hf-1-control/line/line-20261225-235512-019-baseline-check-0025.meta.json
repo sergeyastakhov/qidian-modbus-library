@@ -1,0 +1,16 @@
+{
+  "utc_started": "2026-12-25T20:55:21.043+00:00",
+  "port": "COM6",
+  "slave": 1,
+  "baud": 9600,
+  "parity": "N",
+  "databits": 8,
+  "stopbits": 1,
+  "timeout_s": 0.5,
+  "pause_ms": 100.0,
+  "interval_ms": null,
+  "samples": null,
+  "command": "single",
+  "label": "baseline-check-0025",
+  "read_only": true
+}

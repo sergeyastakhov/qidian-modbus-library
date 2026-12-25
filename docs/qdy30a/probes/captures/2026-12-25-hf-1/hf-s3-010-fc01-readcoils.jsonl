@@ -1,0 +1,2 @@
+{"seq": 1, "utc_start": "2026-12-25T20:24:15.508+00:00", "label": "fc01_read_coils_0000_qty1", "fc": 1, "register": "0x0000", "count": 1, "request": "01 01 00 00 00 01 FD CA", "response": null, "elapsed_ms": 501.183, "transport_status": "timeout", "status": "timeout"}
+{"seq": 2, "utc_start": "2026-12-25T20:24:35.227+00:00", "label": "fc01_read_coils_0000_qty1", "fc": 1, "register": "0x0000", "count": 1, "request": "01 01 00 00 00 01 FD CA", "response": null, "elapsed_ms": 504.683, "transport_status": "timeout", "status": "timeout"}

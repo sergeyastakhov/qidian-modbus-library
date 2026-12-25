@@ -1,0 +1,1 @@
+{"seq": 1, "utc_start": "2026-12-25T20:55:19.338+00:00", "label": "parity-2-try-E", "fc": 3, "register": "0x0025", "count": 1, "request": "01 03 00 25 00 01 95 C1", "response": "01 03 02 00 02 39 85", "elapsed_ms": 42.27, "transport_status": "ok", "status": "ok", "crc_ok": true, "address_ok": true, "response_fc": 3, "words_u16": [2], "words_hex": ["0x0002"], "words_i16": [2]}

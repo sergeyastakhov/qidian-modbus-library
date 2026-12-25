@@ -1,0 +1,104 @@
+
+===== PAGE 1 =====
+QDY30A-HF Anti-Corrosion Level Sensor
+1. Imported ceramic core 
+2.PP sleeve has good chemical, heat and electrical insulation 
+resistance 
+3. Teﬂon cable, long life, more durable 
+4. Ptfe thread corrosion resistance, good sealing 
+5. Strong anti-interference ability 
+6. Reverse wiring and overvoltage protection (current output only) 
+7. Imported ceramic core 
+8. Accuracy :0.5%FS(other accuracy can be customized) 
+9. Measuring medium: liquid between PH3-12 
+10. Measuring range :0~20 meters
+Product Overview
+The integrated anti-corrosion liquid level transmitter adopts high-performance imported ceramic core as 
+the measuring element, and converts the gauge pressure of the measured medium into standard voltage or 
+current signal through high-reliability ampliﬁcation processing circuit and precision temperature 
+compensation. The product is small in size, easy to use and install, and can be directly put into the water to 
+measure the liquid level height from the end of the transmitter to the liquid surface. 
+Mainly measure hydrochloric acid, sulfuric acid, nitric acid, hydroﬂuoric acid, sodium hydroﬂuoride, 
+hydrogen peroxide and other highly corrosive liquids or chemical electroplating wastewater widely used in 
+dry environmental protection, water conservancy, variable frequency water supply, industrial process 
+control, chemical and other ﬁelds of liquid level measurement control.
+Product Parameter
+Material :PP probe, Teﬂon cable 
+Measuring medium: liquid within PH3-12 
+Measuring range :0~200m 
+Overall accuracy :0.5 (default)0.2 (custom) 
+Overload capacity :200% full scale 
+Response time :8ms(up to 90%FS) 
+Medium temperature :-40~70°C 
+Ambient temperature :-40~125°C 
+Power supply voltage :DC10V~32V 
+Output signal :4-20mA, 0-5V, 1-5V, 0-10V 
+Stability: 0.2%F.S/ year 
+Seal class: Probe IP68 
+Process connection: Put in (put into the liquid under test) 
+Storage temperature :-40~125°C 
+Zero temperature drift: soil 0.2%F.S 
+Sensitivity Temperature drift: soil 0.2%F.S 
+Mechanical vibration :20g(20~5000Hz) 
+Impact :100g(11ms) 
+Insulation :100m2/DC250V 
+Medium compatible :PH3-12 medium liquid
+Working Principle
+Working principle 
+The pressure received by the sensor at the liquid surface is as follows :P=pgh+Po 
+P: Pressure strength of the sensor against the liquid surface (for convenience of understanding, hereinafter 
+referred to as pressure) 
+p: Density of the measured liquid 
+g: Acceleration of gravity (9.8015 when debugging) 
+po: atmospheric pressure at the liquid surface 
+h: The depth of the sensor into the liquid 
+When the sensor is put into a certain depth of the measured liquid, the pressure of the measured medium is 
+introduced into the positive pressure chamber of the sensor, and the atmospheric pressure P0 on the liquid 
+surface is connected to the negative pressure chamber of the sensor through the cable airway to oﬀset the 
+P0 on the front side of the sensor, so that the sensor is measured 
+The pressure is :p gh, obviously, by measuring the pressure P, the liquid level depth can be obtained.
+ Size
+Warn! 
+1. The pores of the polymer sieve eﬀectively isolate the water molecules in the humid 
+environment from entering the air duct to form condensation, which ﬂows into the 
+probe 
+Damage to the circuit. (This end should not be directly immersed in water) 
+2. The installation of equipment must be carried out without pressurization and without 
+power supply. 
+3. It is forbidden to measure media that is not compatible with the material of the 
+transmitter. 
+4. When receiving the product, please check whether the packaging is intact, and check 
+whether the transmitter model and speciﬁcations match the product you purchased. 
+5. No modiﬁcations or alterations can be made on the device. 
+6. Do not use brute force when installing the transmitter. 
+7. If the transmitter is installed in a bad site and encounters dangerous damage such as 
+lightning strike or overvoltage, we recommend that the user in the distribution box; 
+or lightning protection and overvoltage protection between the power supply and the 
+transmitter. 
+8. The transmitter can be installed vertically, obliquely or horizontally in the tank and 
+tank, which should ensure that impurities such as sediment are buried or blocked by the 
+transmission 
+Probe section. 
+9. When the medium ﬂuctuates greatly, measures should be taken to ﬁx the probe part 
+of the transmitter, such as adding counterweight to the transmitter or ﬁxing the sleeve. 
+Installation Considerations
+10. In addition to being used as a power supply and signal transmission, the gas conduction 
+cable also plays a key role in atmospheric compensation, and the cable should be avoided 
+during installation 
+The lock is too tight or bent at an acute angle to prevent the air tube from becoming blocked 
+or broken. 
+11. When you need to add an extension cord for on-site installation, please ensure that the 
+wiring part is kept dry and ventilated, and it is strictly forbidden to soak and avoid moisture 
+and dirt 
+Blocking the atmospheric connection pipe in the cable will cause damage to the transmitter 
+or inaccurate measurement. 
+12. Please avoid the cable of the level transmitter being scratched by a knife or other sharp 
+metal body, causing water damage to the transmitter. 
+13. This product belongs to weak current equipment, wiring must be separated from the 
+strong cable, should comply with the relevant national wiring standards (GB/T 
+50312-2016) for wiring. 
+14. Ensure that the power supply voltage meets the transmitter power supply requirements. 
+15. Please do not disassemble by yourself when using, let alone touch the diaphragm, so as 
+not to cause damage. 
+Installation
+Wire
