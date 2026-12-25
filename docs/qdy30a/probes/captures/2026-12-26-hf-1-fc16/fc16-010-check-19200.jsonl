@@ -1,0 +1,1 @@
+{"seq": 1, "utc_start": "2026-12-25T23:14:45.506+00:00", "label": "after-fc16-baud", "fc": 3, "register": "0x0001", "count": 1, "request": "01 03 00 01 00 01 D5 CA", "response": null, "elapsed_ms": 303.551, "transport_status": "timeout", "status": "timeout"}

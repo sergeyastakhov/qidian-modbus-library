@@ -1,0 +1,1 @@
+{"seq": 1, "utc_start": "2026-12-25T23:13:50.459+00:00", "label": "old-address", "fc": 3, "register": "0x0000", "count": 1, "request": "01 03 00 00 00 01 84 0A", "response": null, "elapsed_ms": 512.08, "transport_status": "timeout", "status": "timeout"}

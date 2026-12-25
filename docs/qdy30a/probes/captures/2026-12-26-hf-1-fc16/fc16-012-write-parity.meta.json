@@ -1,0 +1,17 @@
+{
+  "utc_started": "2026-12-25T23:15:02.692+00:00",
+  "port": "COM6",
+  "slave": 1,
+  "baud": 9600,
+  "parity": "N",
+  "databits": 8,
+  "stopbits": 1,
+  "timeout_s": 0.5,
+  "function": 16,
+  "start": "0x0025",
+  "quantity": 1,
+  "values_u16": [
+    1
+  ],
+  "allowed_line_range_only": true
+}

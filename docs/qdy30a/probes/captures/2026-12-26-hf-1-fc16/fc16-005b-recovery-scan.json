@@ -1,0 +1,23 @@
+[
+  {
+    "address": 1,
+    "baud": 9600,
+    "parity": "N",
+    "elapsed_ms": 298.2,
+    "response": null
+  },
+  {
+    "address": 2,
+    "baud": 19200,
+    "parity": "N",
+    "elapsed_ms": 297.4,
+    "response": null
+  },
+  {
+    "address": 2,
+    "baud": 9600,
+    "parity": "N",
+    "elapsed_ms": 138.3,
+    "response": "02 03 02 00 02 7D 85"
+  }
+]
