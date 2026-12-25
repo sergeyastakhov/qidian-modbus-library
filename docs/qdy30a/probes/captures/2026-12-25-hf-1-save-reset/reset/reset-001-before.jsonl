@@ -1,0 +1,1 @@
+{"seq": 1, "utc_start": "2026-12-25T22:13:38.901+00:00", "label": "before_reset_full_block", "fc": 3, "register": "0x0000", "count": 38, "request": "01 03 00 00 00 26 C4 10", "response": "01 83 01 80 F0", "elapsed_ms": 38.338, "transport_status": "ok", "status": "exception", "crc_ok": true, "address_ok": true, "response_fc": 131, "exception_code": 1}

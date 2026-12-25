@@ -65,3 +65,33 @@ python libraries\qidian-modbus-library\docs\qdy30a\probes\qidian_write_probe.py 
 
 Примеры и результаты контролируемых записей — в `captures/2026-12-25-hf-1-control/` и
 [`../RESEARCH-LOG.md`](../RESEARCH-LOG.md), раздел 3.
+
+## `qidian_save_probe.py`
+
+Отправляет только команду сохранения пользовательской области: `FC06`, регистр `0x000F`,
+значение `0`. Требует явного запуска; сам ничего не сохраняет автоматически.
+
+```powershell
+python libraries\qidian-modbus-library\docs\qdy30a\probes\qidian_save_probe.py `
+  --port COM6 --slave 2 --baud 19200 --parity O `
+  --session save-after-change --log-dir .scratch\qidian-save
+```
+
+Сохранение нужно отправлять уже с теми адресом/скоростью/чётностью, которые должны остаться
+после перезапуска питания. Проверено: без этой команды изменения четырёх пользовательских
+параметров теряются после выключения питания; после неё — сохраняются.
+
+## `qidian_reset_probe.py`
+
+Отправляет только команду возврата заводских параметров: `FC06`, регистр `0x0010`,
+значение `1`. **Команда стирает сохранённую пользовательскую конфигурацию.**
+
+```powershell
+python libraries\qidian-modbus-library\docs\qdy30a\probes\qidian_reset_probe.py `
+  --port COM6 --slave 1 --baud 9600 --parity N `
+  --session reset-to-factory --log-dir .scratch\qidian-reset
+```
+
+После сброса нужно заново определить параметры связи: они возвращаются к заводским. На
+проверенном `HF-1` это адрес 1, 9600, N, смещение 0. Результаты всех перезапусков питания —
+в `captures/2026-12-25-hf-1-save-reset/` и [`../RESEARCH-LOG.md`](../RESEARCH-LOG.md), раздел 4.
