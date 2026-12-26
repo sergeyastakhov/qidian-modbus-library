@@ -55,8 +55,10 @@ SHALL читать только `0x0000–0x0003`, `0x0005–0x0006`, `0x000C` �
 
 #### Scenario: Нулевое измерение
 
-- **WHEN** `0x0016` содержит IEEE 754 ноль, а `0x0004` содержит 0
-- **THEN** `state.value` равно `0.0`, а `state.value_raw` равно 0, не `None`
+- **WHEN** `0x0016` содержит IEEE 754 ноль, `0x0004` содержит 0, а масштаб
+  `settings.decimal_places` прочитан равным 1
+- **THEN** `state.value_int` равно 0, `state.value` равно `0.0`, а `state.value_float` равно
+  `0.0`, не `None`
 
 ### Requirement: Сохранение пользовательской области
 

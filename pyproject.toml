@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "qidian-modbus-library"
-version = "0.0.1"
-description = "Work-in-progress Modbus library for Qidian QDY30A level sensors"
+version = "0.1.0"
+description = "Async Modbus library for Qidian QDY30A pressure and level sensors"
 readme = "README.md"
 requires-python = ">=3.14"
 license = "MIT"
@@ -16,11 +16,12 @@ keywords = [
   "modbus-rtu",
   "rs485",
   "level sensor",
+  "pressure sensor",
   "home-automation",
   "qidian",
 ]
 classifiers = [
-  "Development Status :: 1 - Planning",
+  "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
   "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
@@ -29,7 +30,7 @@ classifiers = [
   "Topic :: System :: Hardware",
   "Typing :: Typed",
 ]
-dependencies = []
+dependencies = ["modbus-connection>=4.12.4,<5"]
 
 [project.optional-dependencies]
 test = [
@@ -52,7 +53,14 @@ Changelog = "https://github.com/sergeyastakhov/qidian-modbus-library/blob/main/C
 packages = ["src/qidian_modbus_library"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/qidian_modbus_library", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+include = [
+  "src/qidian_modbus_library",
+  "scripts",
+  "tests",
+  "README.md",
+  "CHANGELOG.md",
+  "LICENSE",
+]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
