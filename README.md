@@ -1,12 +1,19 @@
 # Qidian Modbus Library
 
-Async Python library for **Qidian QDY30A** pressure and level sensors over Modbus RTU.
+Async Python library for **Qidian** pressure and level sensors over Modbus RTU.
 The library accepts a caller-owned `modbus-connection` unit and does not depend on
 Home Assistant or open a port itself.
 
 The live-tested unit is an `HF-1` at address 1, 9600 8N1, with unit code 17 (`cm`) and one
 decimal place. QDY30A-B is documented as having an RS485 option, but no B unit was connected:
 its interface, register applicability and timing are not live-verified.
+
+| QDY30A-HF | QDY30A-B |
+|---|---|
+| <img src="https://raw.githubusercontent.com/sergeyastakhov/qidian-modbus-library/main/docs/qdy30a/images/qdy30a-hf.png" width="360" alt="QDY30A-HF, light body and white cable"> | <img src="https://raw.githubusercontent.com/sergeyastakhov/qidian-modbus-library/main/docs/qdy30a/images/qdy30a-b.png" width="360" alt="QDY30A-B, metal body and black cable"> |
+
+The photographs were supplied by the project owner and show the two housings; they do not
+establish the wiring or firmware of a particular unit.
 
 ## Install
 
@@ -160,13 +167,6 @@ the repository:
 - [Manufacturer sources and checksums](https://github.com/sergeyastakhov/qidian-modbus-library/blob/main/docs/qdy30a/sources/README.md)
 - [Probe scripts](https://github.com/sergeyastakhov/qidian-modbus-library/blob/main/docs/qdy30a/probes/README.md)
 - [Changelog](https://github.com/sergeyastakhov/qidian-modbus-library/blob/main/CHANGELOG.md)
-
-| QDY30A-HF | QDY30A-B |
-|---|---|
-| <img src="https://raw.githubusercontent.com/sergeyastakhov/qidian-modbus-library/main/docs/qdy30a/images/qdy30a-hf.png" width="360" alt="QDY30A-HF, light body and white cable"> | <img src="https://raw.githubusercontent.com/sergeyastakhov/qidian-modbus-library/main/docs/qdy30a/images/qdy30a-b.png" width="360" alt="QDY30A-B, metal body and black cable"> |
-
-The photographs were supplied by the project owner and show the two housings; they do not
-establish the wiring or firmware of a particular unit.
 
 ## Development
 
